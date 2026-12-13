@@ -1,0 +1,37 @@
+
+STUDENT PERFORMANCE ANALYZER
+PROJECT ANALYSIS REPORT
+
+Total Students: 500
+
+1. ATTENDANCE VS MARKS
+Correlation: 0.424
+There is a moderate positive relationship between attendance
+and students' average marks.
+
+2. BEST PERFORMING DEPARTMENT
+Department: Mechanical
+Average Marks: 61.83
+
+3. WEAKEST SUBJECT
+Subject: Statistics
+Average Marks: 55.50
+
+4. INTERNET ACCESS EFFECT
+Students with Internet: 60.82
+Students without Internet: 57.23
+
+5. AT-RISK STUDENTS
+Total At-Risk Students: 49
+Percentage: 9.80%
+
+CONCLUSION:
+The analysis shows a positive association between attendance
+and academic performance. Mechanical is the best-performing
+department, while Statistics is the weakest subject.
+Students without internet access have a lower average in this
+dataset. 49 students require additional academic
+attention based on the project's at-risk criteria.
+
+Note: These findings describe associations in this dataset
+and do not establish cause and effect.
