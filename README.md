@@ -69,3 +69,7 @@ This project demonstrates how Python data analysis libraries can be used to unde
 Author
 
 B.Tech – Artificial Intelligence and Data Science
+
+## Dashboard Preview
+
+![Student Performance Dashboard](student_dashboard.png)
